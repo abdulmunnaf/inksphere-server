@@ -5,16 +5,22 @@
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "seed": "node seed.js",
+    "test": "node --test tests/*.test.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "@better-auth/mongo-adapter": "^1.7.28",
+    "better-auth": "^1.7.28",
+    "cookie-parser": "^1.4.7",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
-    "mongodb": "^7.3.0"
+    "jsonwebtoken": "^9.0.3",
+    "mongodb": "^7.3.0",
+    "stripe": "^23.1.0"
   }
 }
